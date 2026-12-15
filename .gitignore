@@ -1,0 +1,14 @@
+# Large real and processed datasets
+dataset/real/
+dataset/processed/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS and editor
+.DS_Store
+.vscode/
+.idea/

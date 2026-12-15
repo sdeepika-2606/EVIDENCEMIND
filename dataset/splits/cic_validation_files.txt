@@ -1,0 +1,2 @@
+Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.jsonl
+Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.jsonl

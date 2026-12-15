@@ -1,0 +1,15 @@
+{"evidence_type": "CAF", "description": "Subscriber identity details associated with a phone number", "classification": "CAF", "source": "synthetic"}
+{"evidence_type": "SYSTEM_LOG", "description": "Multiple failed login attempts", "classification": "SYSTEM_LOG", "source": "synthetic"}
+{"evidence_type": "EMAIL", "description": "Email containing a suspicious attachment reference", "classification": "EMAIL", "source": "synthetic"}
+{"evidence_type": "CDR", "description": "Frequent calls occurring late at night", "classification": "CDR", "source": "synthetic"}
+{"evidence_type": "IPDR", "description": "Frequent connections to suspicious ports", "classification": "IPDR", "source": "synthetic"}
+{"evidence_type": "CDR", "description": "Repeated calls between two unknown numbers", "classification": "CDR", "source": "synthetic"}
+{"evidence_type": "EMAIL", "description": "Repeated emails from an unfamiliar sender", "classification": "EMAIL", "source": "synthetic"}
+{"evidence_type": "CHAT", "description": "Messages discussing an unusual financial transaction", "classification": "CHAT", "source": "synthetic"}
+{"evidence_type": "CAF", "description": "SIM registration information requiring verification", "classification": "CAF", "source": "synthetic"}
+{"evidence_type": "IPDR", "description": "Repeated network connections to an unfamiliar IP", "classification": "IPDR", "source": "synthetic"}
+{"evidence_type": "SYSTEM_LOG", "description": "Unusual privilege escalation event", "classification": "SYSTEM_LOG", "source": "synthetic"}
+{"evidence_type": "CDR", "description": "Unusual call frequency with a single contact", "classification": "CDR", "source": "synthetic"}
+{"evidence_type": "CHAT", "description": "Repeated communication about a suspicious activity", "classification": "CHAT", "source": "synthetic"}
+{"evidence_type": "SYSTEM_LOG", "description": "Unexpected access to a restricted resource", "classification": "SYSTEM_LOG", "source": "synthetic"}
+{"evidence_type": "IPDR", "description": "Unusual outbound traffic volume", "classification": "IPDR", "source": "synthetic"}
